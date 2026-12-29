@@ -15,7 +15,7 @@
 
 ### *Building systems that see, think, and act — in real time.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=1000&color=7C3AED&center=true&vCenter=true&multiline=true&width=700&height=60&lines=AI+%2F+ML+Engineer+%7C+Computer+Vision+%7C+LLM+Systems;Cybersecurity+%7C+Full-Stack+%7C+Student+Builder." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=1000&color=7C3AED&center=true&vCenter=true&multiline=true&width=700&height=60&lines=AI+%2F+ML+Engineer+%7C+Computer+Vision+%7C+LLM+Systems;Full-Stack+%7C+Student+Builder." alt="Typing SVG" />
 
 <br/>
 
