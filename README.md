@@ -38,8 +38,8 @@ I build AI systems end to end, from the model to the interface people use. My wo
 ## Right now
 
 <p align="center">
-  <img src="assets/live-activity.svg" width="410" alt="My GitHub activity over the last 26 weeks, refreshed daily">
-  <img src="assets/live-latest.svg" width="410" alt="The three repositories I worked on most recently, refreshed daily">
+  <img src="assets/live-activity.svg" width="410" alt="My GitHub activity over the last 26 weeks, refreshed automatically">
+  <img src="assets/live-latest.svg" width="410" alt="The three repositories I worked on most recently, refreshed automatically">
 </p>
 
 ## Skills
