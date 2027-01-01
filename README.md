@@ -84,6 +84,6 @@ I build AI systems end to end, from the model to the interface people use. My wo
   <a href="https://github.com/saiadithya-k/saiadithya-k/issues/new?title=dot%3A%20blue&body=Press%20the%20green%20button%20to%20add%20your%20dot.%20Nothing%20else%20to%20write."><img src="assets/dot-blue.svg" width="64" alt="Add a blue dot"></a>
 </p>
 
-<p align="center"><!--petals-->No visitor petals yet. Yours can be the first.<!--/petals--></p>
+<p align="center"><!--petals-->1 visitor petal so far. Latest: <a href="https://github.com/saiadithya-k">saiadithya-k</a><!--/petals--></p>
 
 <p align="center"><img src="assets/ribbon.svg" width="830" alt=""></p>
