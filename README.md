@@ -38,8 +38,8 @@ I build AI systems end to end, from the model to the interface people use. My wo
 ## Right now
 
 <p align="center">
-  <img src="assets/live-activity.svg" width="410" alt="My GitHub activity over the last 26 weeks, refreshed automatically">
-  <img src="assets/live-latest.svg" width="410" alt="The three repositories I worked on most recently, refreshed automatically">
+  <img src="https://raw.githubusercontent.com/saiadithya-k/saiadithya-k/2684efb0191ab938fd13ee246c417c79fc791610/assets/live-activity.svg" width="410" alt="My GitHub activity over the last 26 weeks, refreshed automatically">
+  <img src="https://raw.githubusercontent.com/saiadithya-k/saiadithya-k/2684efb0191ab938fd13ee246c417c79fc791610/assets/live-latest.svg" width="410" alt="The three repositories I worked on most recently, refreshed automatically">
 </p>
 
 ## Skills
@@ -70,7 +70,7 @@ I build AI systems end to end, from the model to the interface people use. My wo
 
 ## Leave a dot
 
-<p align="center"><img src="assets/wall.svg" width="830" alt="A flower made of dots that opens from its centre. The first 100 are mine and the outer petals were added by visitors."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/saiadithya-k/saiadithya-k/2684efb0191ab938fd13ee246c417c79fc791610/assets/wall.svg" width="830" alt="A flower made of dots that opens from its centre. The first 100 are mine and the outer petals were added by visitors."></p>
 
 <h3 align="center">100 dots are mine. The next one is yours.</h3>
 
