@@ -38,8 +38,8 @@ I build AI systems end to end, from the model to the interface people use. My wo
 ## Right now
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/saiadithya-k/saiadithya-k/2684efb0191ab938fd13ee246c417c79fc791610/assets/live-activity.svg" width="410" alt="My GitHub activity over the last 26 weeks, refreshed automatically">
-  <img src="https://raw.githubusercontent.com/saiadithya-k/saiadithya-k/2684efb0191ab938fd13ee246c417c79fc791610/assets/live-latest.svg" width="410" alt="The three repositories I worked on most recently, refreshed automatically">
+  <img src="https://raw.githubusercontent.com/saiadithya-k/saiadithya-k/26d5d7df53c63ce4b03738436a193446de3d2b35/assets/live-activity.svg" width="410" alt="My GitHub activity over the last 26 weeks, refreshed automatically">
+  <img src="https://raw.githubusercontent.com/saiadithya-k/saiadithya-k/26d5d7df53c63ce4b03738436a193446de3d2b35/assets/live-latest.svg" width="410" alt="The three repositories I worked on most recently, refreshed automatically">
 </p>
 
 ## Skills
